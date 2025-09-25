@@ -1,0 +1,39 @@
+/* Write your CSS here */
+.home-route-bg-con {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+  background-size: cover;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Bree Serif;
+}
+@media (min-width: 768px) {
+  .home-route-bg-con {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  }
+}
+.home-route-con {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.title-con {
+  display: flex;
+  margin: 5px;
+}
+.ipl-logo {
+  height: 20px;
+  width: 10px;
+}
+.title {
+  font-size: 32px;
+  font-family: Bree Serif;
+}
+.team-cards-con {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+}
